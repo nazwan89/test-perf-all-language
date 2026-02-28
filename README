@@ -1,0 +1,23 @@
+run script
+
+BASH: bash bash/loop.sh
+C#: 
+C++: g++ -o c++/loop c++/loop.cpp && c++/loop
+DART: 
+ELIXIR: elixir elixir/loop.exs
+GOLANG: go run golang/loop.go
+GROOVY: groovy groovy/Loop.groovy
+JAVA: 
+KOTLIN: kotlinc kotlin/Loop.kt -include-runtime -d kotlin/Loop.jar && java -jar kotlin/Loop.jar
+LUA: lua lua/loop.lua
+NODEJS: node nodejs/loop.js
+PERL: perl perl/loop.pl
+PHP: php php/loop.php
+PHYTHON: python3 phyton/loop.py
+POWER_SHELL: pwsh powershell/loop.ps1
+R: Rscript r/loop.R
+RUBY: ruby ruby/loop.rb
+RUST: rustc -o rust/loop rust/loop.rs && rust/loop
+SCALA:
+SWIFT: swift swift/loop.swift
+TYPESCRIPT: ts-node typescript/loop.ts
